@@ -39,10 +39,8 @@ const jhader: Developer = {
 ### ▸ activity
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=trippyjns1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6e6e6&text_color=9ca3af&icon_color=e6e6e6" />
-  <img height="150" src="https://streak-stats.demolab.com?user=trippyjns1&hide_border=true&background=0d1117&ring=e6e6e6&fire=e6e6e6&currStreakLabel=e6e6e6&sideLabels=9ca3af&currStreakNum=e6e6e6&sideNums=e6e6e6&dates=6b7280" />
+  <img src="https://raw.githubusercontent.com/trippyjns1/trippyjns1/output/snake.svg" alt="snake" />
 </p>
-
 ---
 
 <div align="center">
