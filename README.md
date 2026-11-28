@@ -18,8 +18,7 @@ const jhader: Developer = {
   location: "Peru 🇵🇪",
   focus: ["APIs", "SaaS", "Web Apps"],
   studying: "Software Engineering",
-  hobbies: ["Gaming", "Music", "BJJ"],
-  motto: "Ship it, even in the dark.",
+  hobbies: ["Gaming", "Music", "BJJ"]
 };
 ```
 
